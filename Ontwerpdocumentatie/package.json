@@ -1,0 +1,11 @@
+{
+  "name": "prototyping-tools",
+  "version": "1.0.0",
+  "description": "Prototyping Tools Portfolio",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [],
+  "author": "Giera Julia",
+  "license": "ISC"
+}

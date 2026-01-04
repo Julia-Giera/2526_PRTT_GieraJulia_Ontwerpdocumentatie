@@ -1,0 +1,108 @@
+
+/* YOUR EXACT CUSTOM STYLES */
+body {
+    font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+}
+
+.mobile-menu {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.mobile-menu.open {
+    transform: translateX(0);
+}
+
+.hero-section {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background with blur effect */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    filter: blur(8px);
+    z-index: -1;
+}
+
+/* Dark overlay for readability */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.2);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.content-card {
+    background: linear-gradient(135deg, #c4a76b 0%, #b89a5f 100%);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.week-button {
+    background: linear-gradient(135deg, #e8c48a 0%, #d4af7a 100%);
+    border-radius: 16px;
+    padding: 16px 24px;
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #8b4513;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    min-height: 60px;
+    white-space: nowrap;
+}
+
+.week-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(135deg, #f0d4a0 0%, #dcc08a 100%);
+}
+
+.download-link {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.download-link:hover {
+    color: #1d4ed8;
+}
+
+@keyframes flicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.85; }
+}
+
+.site-title {
+    animation: flicker 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.site-title:hover {
+    text-decoration: underline;
+    animation: none;
+    opacity: 1;
+}
